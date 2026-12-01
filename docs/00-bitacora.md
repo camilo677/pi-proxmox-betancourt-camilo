@@ -54,7 +54,17 @@ las evidencias utiles; evita frases generales como "he trabajado en Proxmox".
   ip -br addr
   pveversion
   df -h
+  ```  
 
+## Sesion 05 - 1/12/26
+
+* **Objetivo:** Añadir y configurar un segundo disco virtual en Proxmox VE (`pve-betancourt`) para destinarlo a copias de seguridad.
+* **Acciones realizadas:**
+  * Registro del estado inicial de discos con `lsblk`, apagado ordenado del nodo y creación del disco virtual `pve-datos.vdi` (20 GiB) en VirtualBox.
+  * Identificación del nuevo dispositivo en el sistema tras el arranque y creación del directorio `copias-disco` formateado en `ext4` desde la interfaz de Proxmox.
+  * Selección de la opción Respaldo en el desplegable Contenido de `copias-disco` para habilitar copias de seguridad.
+  * Verificación del montaje y estado del almacenamiento.
+    
 Anadir una entrada con esta estructura en cada sesion. El historial de
 GitHub registra los commits; no hace falta incluir el hash del propio
 commit dentro de su entrada de bitacora.
