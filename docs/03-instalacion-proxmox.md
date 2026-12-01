@@ -50,7 +50,13 @@ El Almacenamiento
 ## Ampliación: Añade un segundo disco virtual
 
 Creamos y le añadimos al proxmox un segundo disco duro virtual.
+
 <img width="649" height="436" alt="image" src="https://github.com/user-attachments/assets/9f2892f6-4714-419c-b12c-1393f8bc38d3" />
+
+Comparado con la captura de la salida anterior de lsblk, esta vez se ve añadido el nuevo disco (/dev/sdb) de 20G
+
+<img width="605" height="237" alt="image" src="https://github.com/user-attachments/assets/599d119f-716b-4249-b2b7-6aa03e36b822" />
+
 
 
 La Red
