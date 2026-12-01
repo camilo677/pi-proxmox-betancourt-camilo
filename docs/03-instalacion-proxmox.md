@@ -57,9 +57,17 @@ Comparado con la captura de la salida anterior de lsblk, esta vez se ve añadido
 
 <img width="605" height="237" alt="image" src="https://github.com/user-attachments/assets/599d119f-716b-4249-b2b7-6aa03e36b822" />
 
+En el nodo, creamos un directorio seleccionando el disco nuevo, el sistema de archivos ext4, lo llamamos copias-disco y activamos Add Storage.
+
+<img width="1402" height="155" alt="image" src="https://github.com/user-attachments/assets/66ae78f8-dea4-43f4-8599-5ea315d429a1" />
+
+Verificamos que en la tabla de almacenamientos, copias-disco muestra  que está montado en /mnt/pve/copias-disco y activo.
+
+<img width="557" height="227" alt="image" src="https://github.com/user-attachments/assets/757cefa7-cc3d-4c77-8fac-a5bf7712e9d4" />
+<img width="766" height="86" alt="image" src="https://github.com/user-attachments/assets/1bcdd322-8716-46ca-9879-6b1d80b3089a" />
 
 
-La Red
+## La Red
 
 
 <img width="659" height="147" alt="image" src="https://github.com/user-attachments/assets/d996d115-0fef-42b0-89de-47716652d69a" />
@@ -75,12 +83,12 @@ Quien puede administrar el nodo
 | `demo-usuario@pve` | Panel PVE | `aula-lectura` (Sys.Syslog) | `/nodes/pve-betancourt` | Acceso restringido de auditoría de pruebas |
 | `demo2-usuario@pve` | Panel PVE | `aula-lectura2` (Sys.Audit) | `/nodes/pve-betancourt` | Acceso restringido de auditoría de pruebas |
 
-Los Accesos y la Seguridad
+## Los Accesos y la Seguridad
 
 El usuario con el que se está entrando es el root y la contraseña que elegí instalar.
 El firewall interno de Proxmox no es necesario activarlo ahora mismo para esta práctica, por lo que se queda desactivado para evitar bloqueos de red innecesarios.
 
-Reparto de Recursos (CPU, Memoria y Disco)
+## Reparto de Recursos (CPU, Memoria y Disco)
 
 
 | Elemento | CPU / vCPU | RAM | Disco / Almacenamiento | Motivo del reparto |
