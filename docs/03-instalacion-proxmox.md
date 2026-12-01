@@ -47,6 +47,12 @@ El Almacenamiento
 | **`local-lvm`** | LVM-thin | `pve/data` | `/dev/sda3` (`pve-data`) | Imagen del disco, Contenedor | ~18 GiB | ~29,9 GiB
 
 
+## Ampliación: Añade un segundo disco virtual
+
+Creamos y le añadimos al proxmox un segundo disco duro virtual.
+<img width="649" height="436" alt="image" src="https://github.com/user-attachments/assets/9f2892f6-4714-419c-b12c-1393f8bc38d3" />
+
+
 La Red
 
 
