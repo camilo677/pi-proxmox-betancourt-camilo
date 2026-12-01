@@ -61,6 +61,10 @@ En el nodo, creamos un directorio seleccionando el disco nuevo, el sistema de ar
 
 <img width="1402" height="155" alt="image" src="https://github.com/user-attachments/assets/66ae78f8-dea4-43f4-8599-5ea315d429a1" />
 
+Y editamos su contenido para en "contenido" añair la opción de respaldo o backup y dejamos desmarcada la opción de shared.
+
+<img width="705" height="424" alt="image" src="https://github.com/user-attachments/assets/f3035bfb-774d-48c8-8829-0c43ac3fc6d7" />
+
 Verificamos que en la tabla de almacenamientos, copias-disco muestra  que está montado en /mnt/pve/copias-disco y activo.
 
 <img width="557" height="227" alt="image" src="https://github.com/user-attachments/assets/757cefa7-cc3d-4c77-8fac-a5bf7712e9d4" />
