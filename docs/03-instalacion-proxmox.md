@@ -55,6 +55,7 @@ La Red
 <img width="690" height="249" alt="image" src="https://github.com/user-attachments/assets/ff7564ab-f541-4a1d-adcc-1971443630a7" />
 
 Quien puede administrar el nodo
+(Este es el resultado de la tabla tras realizar el ejercicio guiado: crear y probar un acceso limitado)
 
 | Cuenta | Dónde se utiliza | Rol / Permisos | Ámbito | Para qué la necesitas |
 | :--- | :--- | :--- | :--- | :--- |
